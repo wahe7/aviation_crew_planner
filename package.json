@@ -1,0 +1,10 @@
+{
+  "name": "polaris-aviation-crew-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "plan": "node src/cli.js",
+    "test": "node --test"
+  }
+}
